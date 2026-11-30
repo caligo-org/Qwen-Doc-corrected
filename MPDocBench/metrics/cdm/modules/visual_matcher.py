@@ -51,9 +51,7 @@ def norm_same_token(token):
         "\\prime": "'",
         "\\ast": "*",
         "\\left<": "\\langle",
-        "\\right>": "\\rangle",
-        "\\leqslant": "\\leq",
-        "\\geqslant": "\\geq"
+        "\\right>": "\\rangle"
     }
     if token in special_map.keys():
         token = special_map[token]
